@@ -1,0 +1,991 @@
+#gameNav {
+    background-color: #0d0d0d;
+    padding: 14px 0;
+    border-bottom: 1px solid #1a1a1a;
+}
+
+#brandIcon {
+    color: #c8ff00;
+    font-size: 1.4rem;
+}
+
+#brandName {
+    color: #c8ff00;
+    font-size: 1.25rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.gameLink {
+    color: #e0e0e0 !important;
+    font-size: 0.95rem;
+    font-weight: 500;
+    padding: 6px 14px !important;
+    transition: color 0.2s;
+}
+
+.gameLink:hover {
+    color: #c8ff00 !important;
+}
+
+.gameActive {
+    color: #c8ff00 !important;
+    font-size: 0.95rem;
+    font-weight: 600;
+    padding: 6px 14px !important;
+}
+
+.gameIconRight {
+    color: #e0e0e0;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.gameIconRight:hover {
+    color: #c8ff00;
+}
+
+#signInBtn {
+    background-color: #c8ff00;
+    color: #0d0d0d;
+    font-weight: 700;
+    font-size: 0.9rem;
+    padding: 8px 22px;
+    border-radius: 8px;
+    border: none;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+#signInBtn:hover {
+    background-color: #b0e000;
+    transform: translateY(-1px);
+}
+
+#gameNav .navbar-toggler {
+    border-color: #c8ff00;
+}
+
+#gameNav .navbar-toggler-icon {
+    filter: invert(1) sepia(1) saturate(10) hue-rotate(40deg);
+}
+
+@media (max-width: 991px) {
+    #gameNavContent {
+        background-color: #111;
+        padding: 16px;
+        border-radius: 8px;
+        margin-top: 10px;
+    }
+
+    .gameLink,
+    .gameActive {
+        padding: 10px 8px !important;
+        border-bottom: 1px solid #1e1e1e;
+    }
+
+    .d-flex.align-items-center.gap-3 {
+        margin-top: 16px;
+        padding-top: 12px;
+        border-top: 1px solid #1e1e1e;
+        justify-content: flex-start;
+    }
+
+    #signInBtn {
+        margin-left: auto;
+    }
+}
+
+#gameFooter {
+    background-color: #0a0a0f;
+    color: #e0e0e0;
+}
+
+#footerBrandIcon {
+    color: #c8ff00;
+    font-size: 21px;
+}
+
+#footerBrandName {
+    color: #c8ff00;
+    font-size: 19px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+#footerDesc {
+    color: #8a8a9a;
+    font-size: 14px;
+    line-height: 1.7;
+    max-width: 260px;
+}
+
+.footerSocial {
+    color: #8a8a9a;
+    font-size: 17px;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.footerSocial:hover {
+    color: #c8ff00;
+}
+
+.footerHeading {
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+.footerLink {
+    color: #8a8a9a;
+    text-decoration: none;
+    font-size: 14px;
+    display: block;
+    margin-bottom: 12px;
+    transition: color 0.2s;
+}
+
+.footerLink:hover {
+    color: #c8ff00;
+}
+
+#footerBottom {
+    border-top: 1px solid #1e1e2e;
+    padding: 20px 0;
+}
+
+#footerCopy {
+    color: #5a5a6a;
+    font-size: 13px;
+}
+
+.footerBottomLink {
+    color: #5a5a6a;
+    font-size: 13px;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.footerBottomLink:hover {
+    color: #c8ff00;
+}
+
+@media (max-width: 576px) {
+    #footerDesc {
+        max-width: 100%;
+    }
+
+    #footerBottom .d-flex.gap-4 {
+        gap: 16px !important;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    #footerCopy {
+        text-align: center;
+    }
+}
+
+.gamingHeroSection {
+    background-image: url("images/hero-bg-H6PoyNYD.jpg");
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    padding: 80px 0;
+}
+
+.gamingHeroSection::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: radial-gradient(circle, transparent 20%, #0a0a0a 80%), rgba(10, 10, 10, 0.85);
+    z-index: 0;
+}
+
+.fw-extrabold {
+    font-weight: 900;
+}
+
+.mainHeading {
+    font-family: "Arial Black", Gadget, sans-serif;
+    font-size: 56px;
+    letter-spacing: -1px;
+    line-height: 1.1;
+}
+
+.highlightText {
+    color: #ccff00;
+}
+
+.descriptionText {
+    color: #b0b0b0;
+    font-size: 18px;
+    max-width: 500px;
+    line-height: 1.6;
+}
+
+.btnStartGaming,
+.btnStartGaming:hover,
+.btnStartGaming:focus {
+    background-color: #ccff00;
+    color: #000;
+    border: 2px solid #ccff00;
+    border-radius: 8px;
+    letter-spacing: 0.5px;
+}
+
+.btnWatchTournaments,
+.btnWatchTournaments:hover,
+.btnWatchTournaments:focus {
+    background-color: transparent;
+    color: #ccff00;
+    border: 2px solid #333912;
+    border-radius: 8px;
+    letter-spacing: 0.5px;
+}
+
+.mediaWrapper {
+    padding: 20px;
+}
+
+.imageContainer {
+    border-radius: 16px;
+    overflow: hidden;
+    position: relative;
+    width: 600px;
+    height: 400px;
+}
+
+.borderGlow {
+    border: 4px solid #00ff66;
+    box-shadow: 0 0 25px rgba(0, 255, 102, 0.3);
+}
+
+.setupImage {
+    width: 100%;
+    display: block;
+}
+
+.statsBadge {
+    position: absolute;
+    bottom: -15px;
+    left: -15px;
+    background-color: #12141c;
+    border: 1px solid #222530;
+    border-radius: 12px;
+    min-width: 180px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    z-index: 2;
+}
+
+.trophyIconWrapper {
+    width: 24px;
+    height: 24px;
+}
+
+.trophyIcon {
+    color: #ccff00;
+    font-size: 20px;
+}
+
+.statsLabel {
+    color: #b0b0b0;
+    font-size: 12px;
+}
+
+.statsValue {
+    color: #fff;
+    font-weight: 800;
+    font-size: 20px;
+}
+
+@media (max-width: 991.98px) {
+    .mainHeading {
+        font-size: 40px;
+    }
+
+    .statsBadge {
+        position: relative;
+        bottom: 0;
+        left: 0;
+        margin-top: 20px;
+        display: inline-flex !important;
+    }
+}
+
+#ourGames {
+    background-color: #0a0a0f;
+}
+
+.gamesLabel {
+    color: #c8ff00;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.gamesLineDecor {
+    display: inline-block;
+    width: 40px;
+    height: 2px;
+    background-color: #c8ff00;
+}
+
+.gamesTitle {
+    color: #ffffff;
+    font-size: 42px;
+    font-weight: 800;
+}
+
+.gameCard {
+    position: relative;
+    border-radius: 16px;
+    overflow: hidden;
+    cursor: pointer;
+    border: 2px solid transparent;
+    box-shadow: none;
+    transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gameCard:hover {
+    border: 2px solid #c8ff00;
+    box-shadow: 0 0 16px 2px rgba(200, 255, 0, 0.35),
+        0 0 40px 4px rgba(200, 255, 0, 0.15);
+}
+
+.gameCardImg {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.gameCard:hover .gameCardImg {
+    transform: scale(1.05);
+}
+
+.gameCardOverlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 18px;
+    background: transparent;
+    transition: background 0.3s ease;
+}
+
+.gameCard:hover .gameCardOverlay {
+    background: linear-gradient(to top,
+            rgba(10, 40, 0, 0.85) 0%,
+            rgba(30, 80, 0, 0.4) 40%,
+            rgba(100, 200, 0, 0.15) 100%);
+}
+
+.gameCardBadges {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    opacity: 0;
+    transform: translateY(-8px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.gameCard:hover .gameCardBadges {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.gameBadge {
+    background-color: rgba(20, 20, 35, 0.85);
+    color: #c8ff00;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    border: 1px solid rgba(200, 255, 0, 0.3);
+}
+
+.gameCardTitle {
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 700;
+    margin: 0;
+    opacity: 0;
+    transform: translateY(8px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.gameCard:hover .gameCardTitle {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.gamesNavBtn {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background-color: #1a1a2a;
+    border: 1px solid #2a2a3a;
+    color: #ffffff;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.gamesNavBtn:hover {
+    background-color: #c8ff00;
+    color: #0a0a0f;
+    border-color: #c8ff00;
+}
+
+.gamesViewAll {
+    background-color: transparent;
+    border: 2px solid #c8ff00;
+    color: #c8ff00;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    padding: 12px 32px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.gamesViewAll:hover {
+    background-color: #c8ff00;
+    color: #0a0a0f;
+}
+
+@media (max-width: 768px) {
+    .gameCardImg {
+        height: 220px;
+    }
+
+    .gamesTitle {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 576px) {
+    .carousel-item .row {
+        flex-direction: column;
+    }
+
+    .carousel-item .col-4 {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    .gameCardImg {
+        height: 200px;
+    }
+}
+
+#whatWeDo {
+    background-color: #0a0a0f;
+}
+
+.whatLabel {
+    color: #c8ff00;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.whatLineDecor {
+    display: inline-block;
+    width: 40px;
+    height: 2px;
+    background-color: #c8ff00;
+}
+
+.whatTitle {
+    color: #ffffff;
+    font-size: 42px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.whatHighlight {
+    color: #c8ff00;
+}
+
+.whatCard {
+    background-color: #151520;
+    border-radius: 16px;
+    height: 260px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    position: relative;
+    border: 1px solid transparent;
+    transition: border 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+}
+
+.whatCardHover:hover {
+    border: 1px solid #c8ff00;
+    box-shadow: none;
+}
+
+.whatCorner {
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.whatCardHover:hover .whatCorner {
+    opacity: 1;
+}
+
+.whatCornerTL {
+    top: 8px;
+    left: 8px;
+    border-top: 4px solid #c8ff00;
+    border-left: 4px solid #c8ff00;
+    border-radius: 2px 0 0 0;
+}
+
+.whatCornerBR {
+    bottom: 8px;
+    right: 8px;
+    border-bottom: 4px solid #c8ff00;
+    border-right: 4px solid #c8ff00;
+    border-radius: 0 0 2px 0;
+}
+
+.whatCornerTR,
+.whatCornerBL {
+    display: none;
+}
+
+.whatIconBox {
+    background-color: #1e2035;
+    border-radius: 12px;
+    width: 65px;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s ease;
+}
+
+.whatCardHover:hover .whatIconBox {
+    background-color: #c8ff00;
+}
+
+.whatIcon {
+    color: #c8ff00;
+    font-size: 24px;
+    transition: color 0.3s ease;
+}
+
+.whatCardHover:hover .whatIcon {
+    color: #0a0a0f;
+}
+
+.whatCardTitle {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 700;
+    text-align: center;
+    margin: 0;
+}
+
+.whatCardImg {
+    border-radius: 16px;
+    overflow: hidden;
+    height: 260px;
+}
+
+.whatCardImg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+@media (max-width: 768px) {
+    .whatTitle {
+        font-size: 28px;
+    }
+
+    .col-3 {
+        width: 50% !important;
+    }
+
+    .whatCard,
+    .whatCardImg {
+        height: 200px;
+    }
+}
+
+@media (max-width: 480px) {
+    .col-3 {
+        width: 100% !important;
+    }
+}
+
+#ourTeam {
+    background-color: #0a0a0f;
+}
+
+.teamLabel {
+    color: #c8ff00;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.teamLineDecor {
+    display: inline-block;
+    width: 40px;
+    height: 2px;
+    background-color: #c8ff00;
+}
+
+.teamTitle {
+    color: #ffffff;
+    font-size: 42px;
+    font-weight: 800;
+}
+
+.teamSubtitle {
+    color: #8a8a9a;
+    font-size: 16px;
+}
+
+.teamCard {
+    position: relative;
+    border-radius: 16px;
+    overflow: hidden;
+    cursor: pointer;
+    height: 360px;
+}
+
+.teamImg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+    display: block;
+    filter: grayscale(100%);
+    transition: filter 0.4s ease;
+}
+
+.teamCard:hover .teamImg {
+    filter: grayscale(0%);
+}
+
+.teamOverlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top,
+            rgba(0, 0, 0, 0.9) 0%,
+            rgba(0, 0, 0, 0.4) 40%,
+            transparent 100%);
+}
+
+.teamInfo {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 18px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+}
+
+.teamNickname {
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+    transform: rotate(180deg);
+    color: rgba(255, 255, 255, 0.25);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 4px;
+}
+
+.teamName {
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: 700;
+    margin: 0 0 4px 0;
+}
+
+.teamRole {
+    color: #aaaaaa;
+    font-size: 13px;
+    margin: 0;
+}
+
+.teamRoleHighlight {
+    color: #c8ff00;
+}
+
+.teamAchieve {
+    color: #777777;
+    font-size: 12px;
+    margin: 2px 0 0 0;
+}
+
+@media (max-width: 768px) {
+    .teamTitle {
+        font-size: 28px;
+    }
+
+    .col-3 {
+        width: 50% !important;
+    }
+
+    .teamCard {
+        height: 280px;
+    }
+}
+
+@media (max-width: 480px) {
+    .col-3 {
+        width: 100% !important;
+    }
+}
+
+#contactUs {
+    background-color: #0a0a14;
+}
+
+.contactLabel {
+    color: #c8ff00;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.contactLineDecor {
+    display: inline-block;
+    width: 40px;
+    height: 2px;
+    background-color: #c8ff00;
+}
+
+.contactTitle {
+    color: #ffffff;
+    font-size: 42px;
+    font-weight: 800;
+}
+
+.contactSubtitle {
+    color: #8a8a9a;
+    font-size: 16px;
+}
+
+.contactInfoCard {
+    background-color: #131825;
+    border-radius: 14px;
+    padding: 24px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.contactIconBox {
+    width: 52px;
+    height: 52px;
+    min-width: 52px;
+    border-radius: 50%;
+    background-color: #c8ff00;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #0a0a0f;
+    font-size: 18px;
+}
+
+.contactInfoTitle {
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 700;
+    margin: 0 0 4px 0;
+}
+
+.contactInfoText {
+    color: #8a8a9a;
+    font-size: 14px;
+    margin: 0;
+}
+
+.contactCommunityCard {
+    background: linear-gradient(135deg, #aaff00, #00ff88);
+    border-radius: 14px;
+    padding: 28px;
+}
+
+.contactCommunityTitle {
+    color: #0a0a0f;
+    font-size: 20px;
+    font-weight: 800;
+    margin: 0 0 8px 0;
+}
+
+.contactCommunityText {
+    color: #1a2a0a;
+    font-size: 14px;
+    margin: 0;
+}
+
+.contactSocialBtn {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background-color: #0a0a0f;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    text-decoration: none;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.contactSocialBtn:hover {
+    background-color: #c8ff00;
+    color: #0a0a0f;
+}
+
+.contactFormCard {
+    background-color: #131825;
+    border-radius: 14px;
+    padding: 32px;
+    height: 100%;
+}
+
+.contactFormTitle {
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: 800;
+    margin: 0;
+}
+
+.contactFormLabel {
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    display: block;
+}
+
+.contactInput {
+    width: 100%;
+    background-color: #1e2535;
+    border: 1px solid #2a3045;
+    border-radius: 8px;
+    color: #ffffff;
+    padding: 12px 16px;
+    font-size: 14px;
+    outline: none;
+    transition: border 0.2s;
+}
+
+.contactInput:focus {
+    border-color: #c8ff00;
+}
+
+.contactInput::placeholder {
+    color: #4a5568;
+}
+
+.contactSelect {
+    appearance: auto;
+    cursor: pointer;
+}
+
+.contactSelect option {
+    background-color: #1e2535;
+    color: #ffffff;
+}
+
+.contactTextarea {
+    height: 140px;
+    resize: none;
+}
+
+.contactCheckbox {
+    width: 16px;
+    height: 16px;
+    accent-color: #c8ff00;
+    cursor: pointer;
+}
+
+.contactCheckLabel {
+    color: #8a8a9a;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.contactSendBtn {
+    width: 100%;
+    background-color: #c8ff00;
+    color: #0a0a0f;
+    font-size: 15px;
+    font-weight: 800;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: background-color 0.2s;
+}
+
+.contactSendBtn:hover {
+    background-color: #b0e000;
+}
+
+.contactDivider {
+    border-color: #2a3045;
+    margin: 20px 0;
+}
+
+.contactStatNum {
+    color: #c8ff00;
+    font-size: 28px;
+    font-weight: 800;
+    display: block;
+}
+
+.contactStatLabel {
+    color: #8a8a9a;
+    font-size: 13px;
+    margin: 4px 0 0 0;
+}
+
+@media (max-width: 768px) {
+    .contactTitle {
+        font-size: 28px;
+    }
+
+    .contactFormCard {
+        padding: 20px;
+    }
+}
